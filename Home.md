@@ -19,7 +19,7 @@
 * 进度条模块：WF ProgressBar（安装JSON API时要求安装VI Package Manager，在VI Package Manager中搜索）
 
 ##使用注意
-由于不同安装路径的原因可能会出现缺少子VI,需要手动指定文件位置
+由于不同安装路径的原因可能会出现缺少子VI,通常是外加模块安装位置的原因，需要手动指定文件位置。
 > 例如：缺少PB_NI-Themed_WireFlow.vi
 解决方案：手动指定安装盘符\National Instruments\LabVIEW 2012\examples\WireFlow\WF ProgressBar\Progress bar panels\PB_NI-Themed_WireFlow.vi
 
