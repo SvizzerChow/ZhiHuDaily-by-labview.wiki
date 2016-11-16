@@ -24,9 +24,9 @@
 解决方案：手动指定安装盘符\National Instruments\LabVIEW 2012\examples\WireFlow\WF ProgressBar\Progress bar panels\PB_NI-Themed_WireFlow.vi
 
 ##测试运行环境
-LABVIEW 2012 32位
-JSON API        1.3.1.26
-WF ProgressBar  1.0.1.46
+* LABVIEW 2012 32位
+* JSON API        1.3.1.26
+* WF ProgressBar  1.0.1.46
 
 ## Version
 * v1.3.0
