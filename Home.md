@@ -31,6 +31,7 @@
 ## Version
 * v1.3.0
 * 修复启动网络错误
+* 添加注意事项和测试运行环境
 
 ## Change Log
 * see it [change log][3]
